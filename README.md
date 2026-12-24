@@ -1,6 +1,6 @@
 # Antigravity Mobile Guide — Built by ChatGPT Free
 
-A Bengali-first guide to Google Antigravity's mobile app: controlling AI coding agents from your phone, remote cloud agents, live monitoring, approvals, GitHub and Gemini workflow, practical website-building ideas, limits, safety, and FAQ. Bengali/English toggle, light/dark theme, phone-first.
+An English-first guide (Bengali toggle included) to Google Antigravity's mobile app: controlling AI coding agents from your phone, remote cloud agents, live monitoring, approvals, GitHub and Gemini workflow, practical website-building ideas, limits, safety, and FAQ. English/Bengali toggle, premium light/dark theme, phone-first.
 
 This website was built by **ChatGPT Free** from the same guided prompt given to Claude Sonnet 5.6, as part of a free-model comparison.
 
