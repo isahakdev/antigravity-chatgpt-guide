@@ -4,6 +4,13 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>AI Coding Agents from Your Phone | Google Antigravity Mobile Guide</title>
+<meta name="theme-color" content="#2563eb">
+<meta property="og:type" content="website">
+<meta property="og:title" content="AI Coding Agents from Your Phone | Google Antigravity Mobile Guide">
+<meta property="og:description" content="Launch remote cloud agents, follow desktop or CLI work live, and approve important actions from your phone.">
+<meta property="og:url" content="https://isahakdev.github.io/antigravity-chatgpt-guide/">
+<meta name="twitter:card" content="summary">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0' stop-color='%232563eb'/%3E%3Cstop offset='.55' stop-color='%237c3aed'/%3E%3Cstop offset='1' stop-color='%2306b6d4'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='64' height='64' rx='16' fill='url(%23g)'/%3E%3Ctext x='32' y='42' font-size='30' text-anchor='middle' fill='white' font-family='Arial' font-weight='bold'%3E%E2%9C%A6%3C/text%3E%3C/svg%3E">
 <meta name="description" content="A complete guide to running AI coding agents from your phone with the Google Antigravity Mobile app — Remote Control, GitHub workflow, approvals, limits and safety. This site was built by ChatGPT Free.">
 <style>
 :root{--bg:#f5f7fb;--soft:#eef3fb;--card:#fff;--text:#0f172a;--muted:#5b6b82;--line:#dbe4f0;--brand:#2563eb;--brand2:#7c3aed;--brand3:#06b6d4;--shadow:0 18px 45px rgba(15,23,42,.10)}
@@ -84,129 +91,206 @@ footer{padding:38px 0 48px;color:var(--muted);border-top:1px solid var(--line)}
 .sources a{border:1px solid var(--line);background:var(--card);padding:8px 12px;border-radius:999px;font-weight:750;font-size:.88rem}
 @media(min-width:760px){.g2{grid-template-columns:repeat(2,1fr)}.g3{grid-template-columns:repeat(3,1fr)}.steps{grid-template-columns:repeat(2,1fr)}}
 @media(min-width:1020px){.hero-grid{grid-template-columns:1.08fr .92fr}.split{grid-template-columns:1fr 1fr}}
+
+/* --- Professional chrome: navbar, footer, polish --- */
+html{scroll-padding-top:84px}
+section[id]{scroll-margin-top:84px}
+::selection{background:var(--brand);color:#fff}
+:focus-visible{outline:3px solid var(--brand3);outline-offset:3px;border-radius:8px}
+.skip{position:absolute;left:-999px;top:0;z-index:200;background:var(--brand);color:#fff;padding:10px 16px;border-radius:0 0 12px 0;font-weight:800}
+.skip:focus{left:0}
+header{transition:box-shadow .25s ease}
+header.scrolled{box-shadow:0 12px 34px rgba(15,23,42,.14)}
+.progress{position:absolute;left:0;bottom:-1px;height:3px;width:0;background:linear-gradient(90deg,var(--brand),var(--brand2),var(--brand3));transition:width .1s linear}
+.brand-text{line-height:1.25}
+.desktop-nav{display:none;align-items:center;gap:4px}
+.desktop-nav a{padding:9px 13px;border-radius:999px;font-weight:750;font-size:.93rem;color:var(--muted);transition:color .2s,background .2s}
+.desktop-nav a:hover,.desktop-nav a.active{color:var(--text);background:var(--soft)}
+.control-btn{transition:transform .15s,border-color .2s,background .2s;min-height:40px}
+.control-btn:hover{transform:translateY(-1px);border-color:var(--brand)}
+.hamburger{display:inline-grid;place-items:center;width:42px;height:42px;border:1px solid var(--line);background:var(--card);color:var(--text);border-radius:12px;cursor:pointer}
+.hamburger span{display:block;width:20px;height:2px;background:currentColor;border-radius:2px;position:relative;transition:.25s}
+.hamburger span::before,.hamburger span::after{content:"";position:absolute;left:0;width:20px;height:2px;background:currentColor;border-radius:2px;transition:.25s}
+.hamburger span::before{top:-6px}.hamburger span::after{top:6px}
+.hamburger.open span{background:transparent}
+.hamburger.open span::before{top:0;transform:rotate(45deg)}
+.hamburger.open span::after{top:0;transform:rotate(-45deg)}
+.mobile-menu{display:none;border-top:1px solid var(--line);padding:12px 0 18px}
+.mobile-menu.open{display:grid;gap:4px;animation:drop .22s ease}
+@keyframes drop{from{opacity:0;transform:translateY(-6px)}to{opacity:1;transform:none}}
+.mobile-menu a{padding:13px 14px;border-radius:14px;font-weight:800;background:var(--card);border:1px solid var(--line);display:flex;justify-content:space-between;align-items:center}
+.mobile-menu a:active{border-color:var(--brand)}
+.btn{transition:transform .15s,box-shadow .2s}
+.btn:hover{transform:translateY(-2px);box-shadow:0 14px 30px rgba(37,99,235,.22)}
+.card,.step,.flow-item{transition:transform .2s,border-color .2s}
+.card:hover,.step:hover{transform:translateY(-4px);border-color:var(--brand)}
+.sources a{transition:border-color .2s,transform .15s}
+.sources a:hover{border-color:var(--brand);transform:translateY(-1px)}
+footer{padding:0;background:var(--soft)}
+.footer-main{display:grid;gap:32px;padding:52px 0 36px}
+.footer-brand{display:flex;align-items:center;gap:11px;font-weight:850;color:var(--text);font-size:1.05rem}
+.footer-col h4{margin:0 0 14px;color:var(--text);font-size:.95rem;letter-spacing:.02em}
+.footer-col ul{list-style:none;margin:0;padding:0;display:grid;gap:9px}
+.footer-col a:hover{color:var(--brand)}
+.footer-bottom{border-top:1px solid var(--line);padding:20px 0 28px;display:flex;flex-wrap:wrap;gap:8px 22px;justify-content:space-between;font-size:.9rem}
+.author{color:var(--text);font-weight:800}
+#toTop{position:fixed;right:18px;bottom:18px;z-index:90;width:50px;height:50px;border:0;border-radius:50%;cursor:pointer;color:#fff;font-size:20px;font-weight:900;background:linear-gradient(135deg,var(--brand),var(--brand2));box-shadow:0 16px 36px rgba(37,99,235,.38);opacity:0;pointer-events:none;transform:translateY(12px);transition:.25s}
+#toTop.show{opacity:1;pointer-events:auto;transform:none}
+#toTop:hover{transform:translateY(-3px)}
+@media(min-width:1020px){.desktop-nav{display:flex}.hamburger{display:none}.mobile-menu{display:none!important}.footer-main{grid-template-columns:1.5fr 1fr 1fr 1fr}}
+@media(min-width:640px) and (max-width:1019px){.footer-main{grid-template-columns:1fr 1fr}}
+@media(max-width:480px){.brand small{display:none}.brand{font-size:.98rem}.control-btn{padding:8px 10px}.trust{grid-template-columns:1fr 1fr 1fr;gap:7px}.trust div{padding:11px 9px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{animation:none!important;transition:none!important}}
 </style>
 </head>
 <body>
-<header><div class="wrap nav">
-<a class="brand" href="#top"><span class="logo">✦</span><span>Antigravity Mobile<small data-bn="ফোন থেকে AI Coding Agent" data-en="AI coding agents from your phone">ফোন থেকে AI Coding Agent</small></span></a>
-<div class="controls"><button class="control-btn" id="langBtn">English</button><button class="control-btn" id="themeBtn">🌙</button></div>
-</div></header>
-<main id="top">
+<a class="skip" href="#main" data-bn="মূল কনটেন্টে যান" data-en="Skip to content">Skip to content</a>
+<header id="siteHeader"><div class="wrap nav">
+<a class="brand" href="#top" aria-label="Antigravity Mobile Guide — home"><span class="logo" aria-hidden="true">✦</span><span class="brand-text">Antigravity Mobile<small data-bn="ফোন থেকে AI Coding Agent" data-en="AI coding agents from your phone">AI coding agents from your phone</small></span></a>
+<nav class="desktop-nav" aria-label="Primary"><a href="#intro" data-bn="পরিচিতি" data-en="Introduction">Introduction</a><a href="#features" data-bn="ফিচার" data-en="Features">Features</a><a href="#start" data-bn="শুরু করুন" data-en="Get Started">Get Started</a><a href="#workflow" data-bn="Workflow" data-en="Workflow">Workflow</a><a href="#ideas" data-bn="ধারণা" data-en="Ideas">Ideas</a><a href="#safety" data-bn="সতর্কতা" data-en="Safety">Safety</a><a href="#faq" data-bn="প্রশ্নোত্তর" data-en="FAQ">FAQ</a></nav>
+<div class="controls"><button class="control-btn" id="langBtn" aria-label="Switch language">বাংলা</button><button class="control-btn" id="themeBtn" aria-label="Toggle light and dark theme">🌙</button><button class="hamburger" id="menuBtn" aria-label="Open menu" aria-expanded="false" aria-controls="mobileMenu"><span></span></button></div>
+</div>
+<nav class="wrap mobile-menu" id="mobileMenu" aria-label="Mobile"><a href="#intro"><span data-bn="পরিচিতি" data-en="Introduction">Introduction</span><span aria-hidden="true">→</span></a><a href="#features"><span data-bn="ফিচার" data-en="Features">Features</span><span aria-hidden="true">→</span></a><a href="#start"><span data-bn="শুরু করুন" data-en="Get Started">Get Started</span><span aria-hidden="true">→</span></a><a href="#workflow"><span data-bn="Workflow" data-en="Workflow">Workflow</span><span aria-hidden="true">→</span></a><a href="#ideas"><span data-bn="ধারণা" data-en="Ideas">Ideas</span><span aria-hidden="true">→</span></a><a href="#safety"><span data-bn="সতর্কতা" data-en="Safety">Safety</span><span aria-hidden="true">→</span></a><a href="#faq"><span data-bn="প্রশ্নোত্তর" data-en="FAQ">FAQ</span><span aria-hidden="true">→</span></a></nav>
+<div class="progress" id="progress" aria-hidden="true"></div>
+</header>
+<main id="main"><span id="top"></span>
 <section class="hero"><div class="wrap hero-grid">
 <div>
-<span class="eyebrow"><span class="pulse"></span><span data-bn="Android ও iOS-এর জন্য মোবাইল গাইড" data-en="A mobile guide for Android and iOS">Android ও iOS-এর জন্য মোবাইল গাইড</span></span>
-<h1><span data-bn="ল্যাপটপ ছাড়াই ফোন থেকে" data-en="Control AI coding agents">ল্যাপটপ ছাড়াই ফোন থেকে</span> <span class="grad" data-bn="AI Coding Agent চালান" data-en="from your phone">AI Coding Agent চালান</span></h1>
-<p class="lead" data-bn="Google Antigravity-এর মোবাইল অ্যাপ দিয়ে দূরবর্তী cloud agent শুরু করা, desktop বা CLI agent-এর কাজ live দেখা এবং গুরুত্বপূর্ণ action বা terminal command ফোন থেকেই অনুমোদন করা যায়। এই সাইটটি ChatGPT Free বানিয়েছে।" data-en="With the Google Antigravity mobile app, launch remote cloud agents, follow desktop or CLI work live, and approve important actions from your phone. This site was built by ChatGPT Free.">Google Antigravity-এর মোবাইল অ্যাপ দিয়ে দূরবর্তী cloud agent শুরু করা, desktop বা CLI agent-এর কাজ live দেখা এবং গুরুত্বপূর্ণ action বা terminal command ফোন থেকেই অনুমোদন করা যায়। এই সাইটটি ChatGPT Free বানিয়েছে।</p>
-<div class="actions"><a class="btn primary" href="#start" data-bn="ধাপে ধাপে শুরু করুন →" data-en="Start step by step →">ধাপে ধাপে শুরু করুন →</a><a class="btn" href="#features" data-bn="ফিচারগুলো দেখুন" data-en="Explore features">ফিচারগুলো দেখুন</a></div>
-<div class="trust"><div><strong>Remote</strong><span>Cloud agent</span></div><div><strong>Live</strong><span data-bn="কাজ পর্যবেক্ষণ" data-en="Monitoring">কাজ পর্যবেক্ষণ</span></div><div><strong>Approve</strong><span data-bn="ফোন থেকে অনুমতি" data-en="Phone approvals">ফোন থেকে অনুমতি</span></div></div>
+<span class="eyebrow"><span class="pulse"></span><span data-bn="Android ও iOS-এর জন্য মোবাইল গাইড" data-en="A mobile guide for Android and iOS">A mobile guide for Android and iOS</span></span>
+<h1><span data-bn="ল্যাপটপ ছাড়াই ফোন থেকে" data-en="Control AI coding agents">Control AI coding agents</span> <span class="grad" data-bn="AI Coding Agent চালান" data-en="from your phone">from your phone</span></h1>
+<p class="lead" data-bn="Google Antigravity-এর মোবাইল অ্যাপ দিয়ে দূরবর্তী cloud agent শুরু করা, desktop বা CLI agent-এর কাজ live দেখা এবং গুরুত্বপূর্ণ action বা terminal command ফোন থেকেই অনুমোদন করা যায়। এই সাইটটি ChatGPT Free বানিয়েছে।" data-en="With the Google Antigravity mobile app, launch remote cloud agents, follow desktop or CLI work live, and approve important actions from your phone. This site was built by ChatGPT Free.">With the Google Antigravity mobile app, launch remote cloud agents, follow desktop or CLI work live, and approve important actions from your phone. This site was built by ChatGPT Free.</p>
+<div class="actions"><a class="btn primary" href="#start" data-bn="ধাপে ধাপে শুরু করুন →" data-en="Start step by step →">Start step by step →</a><a class="btn" href="#features" data-bn="ফিচারগুলো দেখুন" data-en="Explore features">Explore features</a></div>
+<div class="trust"><div><strong>Remote</strong><span>Cloud agent</span></div><div><strong>Live</strong><span data-bn="কাজ পর্যবেক্ষণ" data-en="Monitoring">Monitoring</span></div><div><strong>Approve</strong><span data-bn="ফোন থেকে অনুমতি" data-en="Phone approvals">Phone approvals</span></div></div>
 </div>
 <div class="phone-wrap"><div class="phone"><div class="screen">
 <img src="https://images.unsplash.com/photo-1512941937669-90a1b58e7e9c?auto=format&fit=crop&w=1000&q=85" alt="Smartphone in use"><div class="overlay"></div>
 <div class="phone-content">
 <div class="agent-card"><span class="status">● Running</span><strong>Website Agent</strong><br><small style="color:#bfdbfe">GitHub repository connected</small>
-<div class="task"><span class="check">✓</span><span data-bn="প্রজেক্টের ফাইল বিশ্লেষণ সম্পন্ন" data-en="Project files analyzed">প্রজেক্টের ফাইল বিশ্লেষণ সম্পন্ন</span></div>
-<div class="task"><span class="check">✓</span><span data-bn="Responsive homepage তৈরি হচ্ছে" data-en="Building the responsive homepage">Responsive homepage তৈরি হচ্ছে</span></div>
-<div class="task"><span class="check">…</span><span data-bn="Build ও test যাচাইয়ের অপেক্ষায়" data-en="Waiting to verify build and tests">Build ও test যাচাইয়ের অপেক্ষায়</span></div></div>
-<div class="approval"><strong data-bn="অনুমোদন প্রয়োজন" data-en="Approval required">অনুমোদন প্রয়োজন</strong><code>npm run build</code>
-<div class="approval-actions"><button class="deny" id="denyBtn" data-bn="প্রত্যাখ্যান" data-en="Deny">প্রত্যাখ্যান</button><button class="allow" id="allowBtn" data-bn="অনুমোদন" data-en="Approve">অনুমোদন</button></div>
+<div class="task"><span class="check">✓</span><span data-bn="প্রজেক্টের ফাইল বিশ্লেষণ সম্পন্ন" data-en="Project files analyzed">Project files analyzed</span></div>
+<div class="task"><span class="check">✓</span><span data-bn="Responsive homepage তৈরি হচ্ছে" data-en="Building the responsive homepage">Building the responsive homepage</span></div>
+<div class="task"><span class="check">…</span><span data-bn="Build ও test যাচাইয়ের অপেক্ষায়" data-en="Waiting to verify build and tests">Waiting to verify build and tests</span></div></div>
+<div class="approval"><strong data-bn="অনুমোদন প্রয়োজন" data-en="Approval required">Approval required</strong><code>npm run build</code>
+<div class="approval-actions"><button class="deny" id="denyBtn" data-bn="প্রত্যাখ্যান" data-en="Deny">Deny</button><button class="allow" id="allowBtn" data-bn="অনুমোদন" data-en="Approve">Approve</button></div>
 <p id="approvalResult" aria-live="polite"></p></div>
 </div></div></div></div>
 </div></section>
 
-<section><div class="wrap split">
-<div><span class="kicker" data-bn="পরিচিতি" data-en="Introduction">পরিচিতি</span>
-<h2 data-bn="Google Antigravity আসলে কী?" data-en="What is Google Antigravity?">Google Antigravity আসলে কী?</h2>
-<p class="sub" data-bn="Antigravity হলো Google-এর agent-first development platform। AI agent শুধু code suggestion দেয় না; পরিকল্পনা, ফাইল সম্পাদনা, terminal command, browser ব্যবহার ও অগ্রগতি দেখানোর মতো একাধিক ধাপ সম্পন্ন করতে পারে।" data-en="Antigravity is Google's agent-first development platform. Agents can plan, edit files, run commands, use a browser and show progress across many steps.">Antigravity হলো Google-এর agent-first development platform। AI agent শুধু code suggestion দেয় না; পরিকল্পনা, ফাইল সম্পাদনা, terminal command, browser ব্যবহার ও অগ্রগতি দেখানোর মতো একাধিক ধাপ সম্পন্ন করতে পারে।</p>
+<section id="intro"><div class="wrap split">
+<div><span class="kicker" data-bn="পরিচিতি" data-en="Introduction">Introduction</span>
+<h2 data-bn="Google Antigravity আসলে কী?" data-en="What is Google Antigravity?">What is Google Antigravity?</h2>
+<p class="sub" data-bn="Antigravity হলো Google-এর agent-first development platform। AI agent শুধু code suggestion দেয় না; পরিকল্পনা, ফাইল সম্পাদনা, terminal command, browser ব্যবহার ও অগ্রগতি দেখানোর মতো একাধিক ধাপ সম্পন্ন করতে পারে।" data-en="Antigravity is Google's agent-first development platform. Agents can plan, edit files, run commands, use a browser and show progress across many steps.">Antigravity is Google's agent-first development platform. Agents can plan, edit files, run commands, use a browser and show progress across many steps.</p>
 <ul class="checklist">
-<li data-bn="Desktop, CLI ও mobile — একই workflow-এর বিভিন্ন প্রবেশপথ।" data-en="Desktop, CLI and mobile are entry points to the same workflow.">Desktop, CLI ও mobile — একই workflow-এর বিভিন্ন প্রবেশপথ।</li>
-<li data-bn="Agent অনেক ফাইল নিয়ে কাজ করতে পারে, তাই review অপরিহার্য।" data-en="Agents work across many files, so review is essential.">Agent অনেক ফাইল নিয়ে কাজ করতে পারে, তাই review অপরিহার্য।</li>
-<li data-bn="Mobile app remote launch, monitoring ও approval-এর জন্য সবচেয়ে উপযোগী।" data-en="Mobile is best for remote launch, monitoring and approvals.">Mobile app remote launch, monitoring ও approval-এর জন্য সবচেয়ে উপযোগী।</li></ul>
-<div class="notice"><div>ℹ️</div><div><strong data-bn="গুরুত্বপূর্ণ বাস্তবতা" data-en="An important reality">গুরুত্বপূর্ণ বাস্তবতা</strong><p data-bn="ফোন থেকে agent চালানো মানেই পুরো development computer ফোনে চলছে নয় — কাজ cloud বা desktop/CLI session-এ হয়।" data-en="The work runs in the cloud or a desktop/CLI session, not entirely on the phone.">ফোন থেকে agent চালানো মানেই পুরো development computer ফোনে চলছে নয় — কাজ cloud বা desktop/CLI session-এ হয়।</p></div></div>
+<li data-bn="Desktop, CLI ও mobile — একই workflow-এর বিভিন্ন প্রবেশপথ।" data-en="Desktop, CLI and mobile are entry points to the same workflow.">Desktop, CLI and mobile are entry points to the same workflow.</li>
+<li data-bn="Agent অনেক ফাইল নিয়ে কাজ করতে পারে, তাই review অপরিহার্য।" data-en="Agents work across many files, so review is essential.">Agents work across many files, so review is essential.</li>
+<li data-bn="Mobile app remote launch, monitoring ও approval-এর জন্য সবচেয়ে উপযোগী।" data-en="Mobile is best for remote launch, monitoring and approvals.">Mobile is best for remote launch, monitoring and approvals.</li></ul>
+<div class="notice"><div>ℹ️</div><div><strong data-bn="গুরুত্বপূর্ণ বাস্তবতা" data-en="An important reality">An important reality</strong><p data-bn="ফোন থেকে agent চালানো মানেই পুরো development computer ফোনে চলছে নয় — কাজ cloud বা desktop/CLI session-এ হয়।" data-en="The work runs in the cloud or a desktop/CLI session, not entirely on the phone.">The work runs in the cloud or a desktop/CLI session, not entirely on the phone.</p></div></div>
 </div>
-<div class="image-card"><img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&fit=crop&w=1400&q=85" alt="Code on a laptop"><div class="caption"><strong data-bn="Desktop-এর শক্তি, ফোনের নিয়ন্ত্রণ" data-en="Desktop power, phone control">Desktop-এর শক্তি, ফোনের নিয়ন্ত্রণ</strong><br><span data-bn="অগ্রগতি ও অনুমোদন আপনার হাতের ফোনে।" data-en="Progress and approvals stay in your hand.">অগ্রগতি ও অনুমোদন আপনার হাতের ফোনে।</span></div></div>
+<div class="image-card"><img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&fit=crop&w=1400&q=85" alt="Code on a laptop"><div class="caption"><strong data-bn="Desktop-এর শক্তি, ফোনের নিয়ন্ত্রণ" data-en="Desktop power, phone control">Desktop power, phone control</strong><br><span data-bn="অগ্রগতি ও অনুমোদন আপনার হাতের ফোনে।" data-en="Progress and approvals stay in your hand.">Progress and approvals stay in your hand.</span></div></div>
 </div></section>
 
 <section class="alt" id="features"><div class="wrap">
-<span class="kicker" data-bn="মোবাইল অ্যাপ" data-en="Mobile app">মোবাইল অ্যাপ</span>
-<h2 data-bn="Android/iOS অ্যাপ দিয়ে কী করা যায়?" data-en="What can the app do?">Android/iOS অ্যাপ দিয়ে কী করা যায়?</h2>
+<span class="kicker" data-bn="মোবাইল অ্যাপ" data-en="Mobile app">Mobile app</span>
+<h2 data-bn="Android/iOS অ্যাপ দিয়ে কী করা যায়?" data-en="What can the app do?">What can the app do?</h2>
 <div class="grid g3">
-<article class="card"><div class="icon">☁️</div><h3 data-bn="ল্যাপটপ ছাড়া Remote Agent" data-en="Remote agents without a laptop">ল্যাপটপ ছাড়া Remote Agent</h3><p data-bn="GitHub repository যুক্ত করে cloud-এ agent task শুরু করুন।" data-en="Connect a GitHub repo and start cloud agent tasks.">GitHub repository যুক্ত করে cloud-এ agent task শুরু করুন।</p><span class="tag">Remote Agents</span></article>
-<article class="card"><div class="icon">👀</div><h3 data-bn="Desktop/CLI কাজ Live দেখুন" data-en="Watch desktop/CLI live">Desktop/CLI কাজ Live দেখুন</h3><p data-bn="চলমান session মোবাইল থেকে পর্যবেক্ষণ করুন।" data-en="Monitor running sessions from mobile.">চলমান session মোবাইল থেকে পর্যবেক্ষণ করুন।</p><span class="tag">Remote Control</span></article>
-<article class="card"><div class="icon">✅</div><h3 data-bn="গুরুত্বপূর্ণ Action অনুমোদন" data-en="Approve important actions">গুরুত্বপূর্ণ Action অনুমোদন</h3><p data-bn="Terminal command বা file change-এর আগে ফোন থেকে approve/deny করুন।" data-en="Approve or deny commands and file changes from your phone.">Terminal command বা file change-এর আগে ফোন থেকে approve/deny করুন।</p><span class="tag">Human in the loop</span></article>
-<article class="card"><div class="icon">💬</div><h3 data-bn="চলমান কাজে নির্দেশনা" data-en="Guide work in progress">চলমান কাজে নির্দেশনা</h3><p data-bn="সংশোধন বা নতুন অগ্রাধিকার জানান।" data-en="Send corrections and new priorities.">সংশোধন বা নতুন অগ্রাধিকার জানান।</p><span class="tag">Steering</span></article>
-<article class="card"><div class="icon">🔀</div><h3>GitHub Workflow</h3><p data-bn="আলাদা branch বা pull request ব্যবহার করুন, সরাসরি main নয়।" data-en="Use branches and pull requests, not main directly.">আলাদা branch বা pull request ব্যবহার করুন, সরাসরি main নয়।</p><span class="tag">Branch &amp; review</span></article>
-<article class="card"><div class="icon">🧠</div><h3 data-bn="Gemini Model-এর শক্তি" data-en="Gemini models">Gemini Model-এর শক্তি</h3><p data-bn="কোন model পাওয়া যাচ্ছে অ্যাপ ও অ্যাকাউন্ট অনুযায়ী যাচাই করুন।" data-en="Verify available models in your app and account.">কোন model পাওয়া যাচ্ছে অ্যাপ ও অ্যাকাউন্ট অনুযায়ী যাচাই করুন।</p><span class="tag">Gemini</span></article>
+<article class="card"><div class="icon">☁️</div><h3 data-bn="ল্যাপটপ ছাড়া Remote Agent" data-en="Remote agents without a laptop">Remote agents without a laptop</h3><p data-bn="GitHub repository যুক্ত করে cloud-এ agent task শুরু করুন।" data-en="Connect a GitHub repo and start cloud agent tasks.">Connect a GitHub repo and start cloud agent tasks.</p><span class="tag">Remote Agents</span></article>
+<article class="card"><div class="icon">👀</div><h3 data-bn="Desktop/CLI কাজ Live দেখুন" data-en="Watch desktop/CLI live">Watch desktop/CLI live</h3><p data-bn="চলমান session মোবাইল থেকে পর্যবেক্ষণ করুন।" data-en="Monitor running sessions from mobile.">Monitor running sessions from mobile.</p><span class="tag">Remote Control</span></article>
+<article class="card"><div class="icon">✅</div><h3 data-bn="গুরুত্বপূর্ণ Action অনুমোদন" data-en="Approve important actions">Approve important actions</h3><p data-bn="Terminal command বা file change-এর আগে ফোন থেকে approve/deny করুন।" data-en="Approve or deny commands and file changes from your phone.">Approve or deny commands and file changes from your phone.</p><span class="tag">Human in the loop</span></article>
+<article class="card"><div class="icon">💬</div><h3 data-bn="চলমান কাজে নির্দেশনা" data-en="Guide work in progress">Guide work in progress</h3><p data-bn="সংশোধন বা নতুন অগ্রাধিকার জানান।" data-en="Send corrections and new priorities.">Send corrections and new priorities.</p><span class="tag">Steering</span></article>
+<article class="card"><div class="icon">🔀</div><h3>GitHub Workflow</h3><p data-bn="আলাদা branch বা pull request ব্যবহার করুন, সরাসরি main নয়।" data-en="Use branches and pull requests, not main directly.">Use branches and pull requests, not main directly.</p><span class="tag">Branch &amp; review</span></article>
+<article class="card"><div class="icon">🧠</div><h3 data-bn="Gemini Model-এর শক্তি" data-en="Gemini models">Gemini models</h3><p data-bn="কোন model পাওয়া যাচ্ছে অ্যাপ ও অ্যাকাউন্ট অনুযায়ী যাচাই করুন।" data-en="Verify available models in your app and account.">Verify available models in your app and account.</p><span class="tag">Gemini</span></article>
 </div></div></section>
 
 <section id="start"><div class="wrap">
-<span class="kicker" data-bn="শুরু করার পথ" data-en="Getting started">শুরু করার পথ</span>
-<h2 data-bn="ধাপে ধাপে Antigravity Mobile শুরু করুন" data-en="Start step by step">ধাপে ধাপে Antigravity Mobile শুরু করুন</h2>
-<p class="sub" data-bn="প্রথমবার ছোট ও নিরাপদ repository দিয়ে পরীক্ষা করুন।" data-en="Test first with a small, safe repository.">প্রথমবার ছোট ও নিরাপদ repository দিয়ে পরীক্ষা করুন।</p>
+<span class="kicker" data-bn="শুরু করার পথ" data-en="Getting started">Getting started</span>
+<h2 data-bn="ধাপে ধাপে Antigravity Mobile শুরু করুন" data-en="Start step by step">Start step by step</h2>
+<p class="sub" data-bn="প্রথমবার ছোট ও নিরাপদ repository দিয়ে পরীক্ষা করুন।" data-en="Test first with a small, safe repository.">Test first with a small, safe repository.</p>
 <div class="steps">
-<article class="step"><div class="num">1</div><div><h3 data-bn="অফিসিয়াল অ্যাপ ইনস্টল করুন" data-en="Install the official app">অফিসিয়াল অ্যাপ ইনস্টল করুন</h3><p data-bn="Google Play/App Store থেকে publisher যাচাই করে নিন।" data-en="Verify the publisher on Google Play/App Store.">Google Play/App Store থেকে publisher যাচাই করে নিন।</p></div></article>
-<article class="step"><div class="num">2</div><div><h3 data-bn="Google Account দিয়ে Sign in" data-en="Sign in">Google Account দিয়ে Sign in</h3><p data-bn="Availability অ্যাকাউন্ট ও অঞ্চলভেদে ভিন্ন হতে পারে।" data-en="Availability varies by account and region.">Availability অ্যাকাউন্ট ও অঞ্চলভেদে ভিন্ন হতে পারে।</p></div></article>
-<article class="step"><div class="num">3</div><div><h3 data-bn="GitHub সংযুক্ত করুন" data-en="Connect GitHub">GitHub সংযুক্ত করুন</h3><p data-bn="শুধু প্রয়োজনীয় repository-তে access দিন।" data-en="Grant access only where needed.">শুধু প্রয়োজনীয় repository-তে access দিন।</p></div></article>
-<article class="step"><div class="num">4</div><div><h3 data-bn="Remote Control সেট করুন" data-en="Set up Remote Control">Remote Control সেট করুন</h3><p data-bn="Desktop/CLI session একই অ্যাকাউন্টে যুক্ত করুন।" data-en="Connect desktop/CLI on the same account.">Desktop/CLI session একই অ্যাকাউন্টে যুক্ত করুন।</p></div></article>
-<article class="step"><div class="num">5</div><div><h3 data-bn="ছোট ও স্পষ্ট Task দিন" data-en="Give a small clear task">ছোট ও স্পষ্ট Task দিন</h3><p data-bn="লক্ষ্য, সীমা ও সফলতার শর্ত পরিষ্কার লিখুন।" data-en="State goal, boundaries and success criteria.">লক্ষ্য, সীমা ও সফলতার শর্ত পরিষ্কার লিখুন।</p></div></article>
-<article class="step"><div class="num">6</div><div><h3 data-bn="Plan, Diff ও Test Review" data-en="Review plan, diff, tests">Plan, Diff ও Test Review</h3><p data-bn="নিশ্চিত না হলে approve করবেন না।" data-en="Do not approve when unsure.">নিশ্চিত না হলে approve করবেন না।</p></div></article>
+<article class="step"><div class="num">1</div><div><h3 data-bn="অফিসিয়াল অ্যাপ ইনস্টল করুন" data-en="Install the official app">Install the official app</h3><p data-bn="Google Play/App Store থেকে publisher যাচাই করে নিন।" data-en="Verify the publisher on Google Play/App Store.">Verify the publisher on Google Play/App Store.</p></div></article>
+<article class="step"><div class="num">2</div><div><h3 data-bn="Google Account দিয়ে Sign in" data-en="Sign in">Sign in</h3><p data-bn="Availability অ্যাকাউন্ট ও অঞ্চলভেদে ভিন্ন হতে পারে।" data-en="Availability varies by account and region.">Availability varies by account and region.</p></div></article>
+<article class="step"><div class="num">3</div><div><h3 data-bn="GitHub সংযুক্ত করুন" data-en="Connect GitHub">Connect GitHub</h3><p data-bn="শুধু প্রয়োজনীয় repository-তে access দিন।" data-en="Grant access only where needed.">Grant access only where needed.</p></div></article>
+<article class="step"><div class="num">4</div><div><h3 data-bn="Remote Control সেট করুন" data-en="Set up Remote Control">Set up Remote Control</h3><p data-bn="Desktop/CLI session একই অ্যাকাউন্টে যুক্ত করুন।" data-en="Connect desktop/CLI on the same account.">Connect desktop/CLI on the same account.</p></div></article>
+<article class="step"><div class="num">5</div><div><h3 data-bn="ছোট ও স্পষ্ট Task দিন" data-en="Give a small clear task">Give a small clear task</h3><p data-bn="লক্ষ্য, সীমা ও সফলতার শর্ত পরিষ্কার লিখুন।" data-en="State goal, boundaries and success criteria.">State goal, boundaries and success criteria.</p></div></article>
+<article class="step"><div class="num">6</div><div><h3 data-bn="Plan, Diff ও Test Review" data-en="Review plan, diff, tests">Review plan, diff, tests</h3><p data-bn="নিশ্চিত না হলে approve করবেন না।" data-en="Do not approve when unsure.">Do not approve when unsure.</p></div></article>
 </div>
-<div class="notice"><div>⚠️</div><div><strong data-bn="Availability যাচাই করুন" data-en="Verify availability">Availability যাচাই করুন</strong><p data-bn="Feature, model ও plan সব দেশে একইভাবে নাও থাকতে পারে — অফিসিয়াল তথ্য দেখুন।" data-en="Features, models and plans may vary — check official info.">Feature, model ও plan সব দেশে একইভাবে নাও থাকতে পারে — অফিসিয়াল তথ্য দেখুন।</p></div></div>
+<div class="notice"><div>⚠️</div><div><strong data-bn="Availability যাচাই করুন" data-en="Verify availability">Verify availability</strong><p data-bn="Feature, model ও plan সব দেশে একইভাবে নাও থাকতে পারে — অফিসিয়াল তথ্য দেখুন।" data-en="Features, models and plans may vary — check official info.">Features, models and plans may vary — check official info.</p></div></div>
 </div></section>
 
-<section><div class="wrap"><div class="workflow">
+<section id="workflow"><div class="wrap"><div class="workflow">
 <span class="kicker" style="color:#7dd3fc">Workflow</span>
-<h2 data-bn="ফোন, GitHub ও Gemini কীভাবে একসঙ্গে কাজ করে?" data-en="How phone, GitHub and Gemini work together">ফোন, GitHub ও Gemini কীভাবে একসঙ্গে কাজ করে?</h2>
-<p class="sub" data-bn="ফোন control room, GitHub source of truth, Gemini-powered agent কাজ সম্পন্নকারী সহকারী।" data-en="Phone is the control room, GitHub the source of truth, the Gemini agent does the work.">ফোন control room, GitHub source of truth, Gemini-powered agent কাজ সম্পন্নকারী সহকারী।</p>
+<h2 data-bn="ফোন, GitHub ও Gemini কীভাবে একসঙ্গে কাজ করে?" data-en="How phone, GitHub and Gemini work together">How phone, GitHub and Gemini work together</h2>
+<p class="sub" data-bn="ফোন control room, GitHub source of truth, Gemini-powered agent কাজ সম্পন্নকারী সহকারী।" data-en="Phone is the control room, GitHub the source of truth, the Gemini agent does the work.">Phone is the control room, GitHub the source of truth, the Gemini agent does the work.</p>
 <div class="flow">
-<div class="flow-item"><div class="icon">📱</div><h3 data-bn="ফোন থেকে নির্দেশ" data-en="Instruction from phone">ফোন থেকে নির্দেশ</h3><p data-bn="Task লিখুন, repository বেছে নিন, সীমা নির্ধারণ করুন।" data-en="Write the task, pick a repo, set boundaries.">Task লিখুন, repository বেছে নিন, সীমা নির্ধারণ করুন।</p></div>
+<div class="flow-item"><div class="icon">📱</div><h3 data-bn="ফোন থেকে নির্দেশ" data-en="Instruction from phone">Instruction from phone</h3><p data-bn="Task লিখুন, repository বেছে নিন, সীমা নির্ধারণ করুন।" data-en="Write the task, pick a repo, set boundaries.">Write the task, pick a repo, set boundaries.</p></div>
 <div class="arrow">↓</div>
-<div class="flow-item"><div class="icon">🧠</div><h3 data-bn="Agent কাজ করে" data-en="Agent does the work">Agent কাজ করে</h3><p data-bn="Code পড়ে, পরিকল্পনা করে, ফাইল বদলায়, অনুমতি চায়।" data-en="Reads code, plans, edits, asks permission.">Code পড়ে, পরিকল্পনা করে, ফাইল বদলায়, অনুমতি চায়।</p></div>
+<div class="flow-item"><div class="icon">🧠</div><h3 data-bn="Agent কাজ করে" data-en="Agent does the work">Agent does the work</h3><p data-bn="Code পড়ে, পরিকল্পনা করে, ফাইল বদলায়, অনুমতি চায়।" data-en="Reads code, plans, edits, asks permission.">Reads code, plans, edits, asks permission.</p></div>
 <div class="arrow">↓</div>
-<div class="flow-item"><div class="icon">🔀</div><h3 data-bn="GitHub-এ Review" data-en="Review on GitHub">GitHub-এ Review</h3><p data-bn="Branch/PR যাচাই করে merge-এর সিদ্ধান্ত নিন।" data-en="Review branch/PR before merging.">Branch/PR যাচাই করে merge-এর সিদ্ধান্ত নিন।</p></div>
+<div class="flow-item"><div class="icon">🔀</div><h3 data-bn="GitHub-এ Review" data-en="Review on GitHub">Review on GitHub</h3><p data-bn="Branch/PR যাচাই করে merge-এর সিদ্ধান্ত নিন।" data-en="Review branch/PR before merging.">Review branch/PR before merging.</p></div>
 </div></div></div></section>
 
 <section id="ideas"><div class="wrap">
-<span class="kicker" data-bn="ব্যবহারিক ধারণা" data-en="Practical ideas">ব্যবহারিক ধারণা</span>
-<h2 data-bn="ফোন থেকে ওয়েবসাইট বানানোর বাস্তবসম্মত উপায়" data-en="Building websites from your phone">ফোন থেকে ওয়েবসাইট বানানোর বাস্তবসম্মত উপায়</h2>
+<span class="kicker" data-bn="ব্যবহারিক ধারণা" data-en="Practical ideas">Practical ideas</span>
+<h2 data-bn="ফোন থেকে ওয়েবসাইট বানানোর বাস্তবসম্মত উপায়" data-en="Building websites from your phone">Building websites from your phone</h2>
 <div class="grid g3">
-<article class="card idea"><img src="https://images.unsplash.com/photo-1467232004584-a241de8bcf5d?auto=format&fit=crop&w=1200&q=85" alt="Website design"><div class="idea-body"><h3>Portfolio / Landing Page</h3><p data-bn="Mobile-first homepage-এর প্রাথমিক সংস্করণ বানান।" data-en="Build a first mobile-first homepage.">Mobile-first homepage-এর প্রাথমিক সংস্করণ বানান।</p><div class="prompt">“Create a mobile-first portfolio homepage in one HTML file. No tracking or external scripts.”</div></div></article>
-<article class="card idea"><img src="https://images.unsplash.com/photo-1551650975-87deedd944c3?auto=format&fit=crop&w=1200&q=85" alt="Mobile design"><div class="idea-body"><h3 data-bn="ছোট ব্যবসার ওয়েবসাইট" data-en="Small-business website">ছোট ব্যবসার ওয়েবসাইট</h3><p data-bn="আসল তথ্য নিজে যাচাই করে বসান।" data-en="Verify and insert real details yourself.">আসল তথ্য নিজে যাচাই করে বসান।</p><div class="prompt">“Build the structure only, with placeholders for prices and phone numbers.”</div></div></article>
-<article class="card idea"><img src="https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=1200&q=85" alt="Code"><div class="idea-body"><h3>Bug Fix / UI</h3><p data-bn="একটি নির্দিষ্ট সমস্যা বেছে নিন।" data-en="Pick one specific issue.">একটি নির্দিষ্ট সমস্যা বেছে নিন।</p><div class="prompt">“Fix only the mobile navigation overlap and run the relevant test.”</div></div></article>
+<article class="card idea"><img src="https://images.unsplash.com/photo-1467232004584-a241de8bcf5d?auto=format&fit=crop&w=1200&q=85" alt="Website design"><div class="idea-body"><h3>Portfolio / Landing Page</h3><p data-bn="Mobile-first homepage-এর প্রাথমিক সংস্করণ বানান।" data-en="Build a first mobile-first homepage.">Build a first mobile-first homepage.</p><div class="prompt">“Create a mobile-first portfolio homepage in one HTML file. No tracking or external scripts.”</div></div></article>
+<article class="card idea"><img src="https://images.unsplash.com/photo-1551650975-87deedd944c3?auto=format&fit=crop&w=1200&q=85" alt="Mobile design"><div class="idea-body"><h3 data-bn="ছোট ব্যবসার ওয়েবসাইট" data-en="Small-business website">Small-business website</h3><p data-bn="আসল তথ্য নিজে যাচাই করে বসান।" data-en="Verify and insert real details yourself.">Verify and insert real details yourself.</p><div class="prompt">“Build the structure only, with placeholders for prices and phone numbers.”</div></div></article>
+<article class="card idea"><img src="https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=1200&q=85" alt="Code"><div class="idea-body"><h3>Bug Fix / UI</h3><p data-bn="একটি নির্দিষ্ট সমস্যা বেছে নিন।" data-en="Pick one specific issue.">Pick one specific issue.</p><div class="prompt">“Fix only the mobile navigation overlap and run the relevant test.”</div></div></article>
 </div></div></section>
 
 <section class="alt" id="safety"><div class="wrap split">
-<div class="image-card"><img src="https://images.unsplash.com/photo-1563986768609-322da13575f3?auto=format&fit=crop&w=1400&q=85" alt="Security"><div class="caption"><strong data-bn="Agent শক্তিশালী, কিন্তু অন্ধ বিশ্বাস নয়" data-en="Powerful agents, never blind trust">Agent শক্তিশালী, কিন্তু অন্ধ বিশ্বাস নয়</strong></div></div>
-<div><span class="kicker" data-bn="সীমাবদ্ধতা ও সতর্কতা" data-en="Limits and cautions">সীমাবদ্ধতা ও সতর্কতা</span>
-<h2 data-bn="যা জানা না থাকলে বিপদ হতে পারে" data-en="What can go wrong">যা জানা না থাকলে বিপদ হতে পারে</h2>
+<div class="image-card"><img src="https://images.unsplash.com/photo-1563986768609-322da13575f3?auto=format&fit=crop&w=1400&q=85" alt="Security"><div class="caption"><strong data-bn="Agent শক্তিশালী, কিন্তু অন্ধ বিশ্বাস নয়" data-en="Powerful agents, never blind trust">Powerful agents, never blind trust</strong></div></div>
+<div><span class="kicker" data-bn="সীমাবদ্ধতা ও সতর্কতা" data-en="Limits and cautions">Limits and cautions</span>
+<h2 data-bn="যা জানা না থাকলে বিপদ হতে পারে" data-en="What can go wrong">What can go wrong</h2>
 <ul class="checklist">
-<li data-bn="Diff না দেখে merge করবেন না।" data-en="Never merge without reviewing the diff.">Diff না দেখে merge করবেন না।</li>
-<li data-bn="অচেনা terminal command approve করবেন না।" data-en="Do not approve unfamiliar commands.">অচেনা terminal command approve করবেন না।</li>
-<li data-bn="API key/password prompt বা code-এ রাখবেন না।" data-en="Keep secrets out of prompts and code.">API key/password prompt বা code-এ রাখবেন না।</li>
-<li data-bn="GitHub access সীমিত রাখুন।" data-en="Keep GitHub access limited.">GitHub access সীমিত রাখুন।</li>
-<li data-bn="Limit, pricing ও availability বদলাতে পারে।" data-en="Limits and pricing can change.">Limit, pricing ও availability বদলাতে পারে।</li>
-<li data-bn="Production কাজে অভিজ্ঞ developer review দরকার।" data-en="Production work needs experienced review.">Production কাজে অভিজ্ঞ developer review দরকার।</li></ul>
-<div class="notice"><div>🛑</div><div><strong data-bn="একটি সহজ নিয়ম" data-en="One simple rule">একটি সহজ নিয়ম</strong><p data-bn="যে command বুঝতে পারছেন না, approve করবেন না।" data-en="Do not approve what you do not understand.">যে command বুঝতে পারছেন না, approve করবেন না।</p></div></div>
+<li data-bn="Diff না দেখে merge করবেন না।" data-en="Never merge without reviewing the diff.">Never merge without reviewing the diff.</li>
+<li data-bn="অচেনা terminal command approve করবেন না।" data-en="Do not approve unfamiliar commands.">Do not approve unfamiliar commands.</li>
+<li data-bn="API key/password prompt বা code-এ রাখবেন না।" data-en="Keep secrets out of prompts and code.">Keep secrets out of prompts and code.</li>
+<li data-bn="GitHub access সীমিত রাখুন।" data-en="Keep GitHub access limited.">Keep GitHub access limited.</li>
+<li data-bn="Limit, pricing ও availability বদলাতে পারে।" data-en="Limits and pricing can change.">Limits and pricing can change.</li>
+<li data-bn="Production কাজে অভিজ্ঞ developer review দরকার।" data-en="Production work needs experienced review.">Production work needs experienced review.</li></ul>
+<div class="notice"><div>🛑</div><div><strong data-bn="একটি সহজ নিয়ম" data-en="One simple rule">One simple rule</strong><p data-bn="যে command বুঝতে পারছেন না, approve করবেন না।" data-en="Do not approve what you do not understand.">Do not approve what you do not understand.</p></div></div>
 </div></div></section>
 
 <section id="faq"><div class="wrap">
-<span class="kicker">FAQ</span><h2 data-bn="সাধারণ প্রশ্নের উত্তর" data-en="Frequently asked questions">সাধারণ প্রশ্নের উত্তর</h2>
-<details><summary data-bn="ল্যাপটপ ছাড়াই কি agent চালানো যায়?" data-en="Can I run an agent without a laptop?">ল্যাপটপ ছাড়াই কি agent চালানো যায়?</summary><p data-bn="Remote Agents workflow-তে cloud-এ কাজ শুরু করা যায়; অ্যাকাউন্টে feature আছে কিনা যাচাই করুন।" data-en="Yes via Remote Agents in the cloud; verify availability.">Remote Agents workflow-তে cloud-এ কাজ শুরু করা যায়; অ্যাকাউন্টে feature আছে কিনা যাচাই করুন।</p></details>
-<details><summary data-bn="Remote Agents আর Remote Control-এর পার্থক্য?" data-en="Remote Agents vs Remote Control?">Remote Agents আর Remote Control-এর পার্থক্য?</summary><p data-bn="Remote Agents cloud-এ নতুন task; Remote Control desktop/CLI session ফোন থেকে দেখা ও অনুমোদন।" data-en="Remote Agents start cloud tasks; Remote Control monitors desktop/CLI sessions.">Remote Agents cloud-এ নতুন task; Remote Control desktop/CLI session ফোন থেকে দেখা ও অনুমোদন।</p></details>
-<details><summary data-bn="GitHub কি বাধ্যতামূলক?" data-en="Is GitHub required?">GitHub কি বাধ্যতামূলক?</summary><p data-bn="Cloud workflow-তে repository সংযোগ গুরুত্বপূর্ণ হতে পারে।" data-en="A repo connection may be important for cloud workflows.">Cloud workflow-তে repository সংযোগ গুরুত্বপূর্ণ হতে পারে।</p></details>
-<details><summary data-bn="দাম বা free limit কত?" data-en="Price or free limit?">দাম বা free limit কত?</summary><p data-bn="এখানে নির্দিষ্ট দাম দাবি করা হয়নি; অফিসিয়াল তথ্য যাচাই করুন।" data-en="No specific price is claimed here; verify official info.">এখানে নির্দিষ্ট দাম দাবি করা হয়নি; অফিসিয়াল তথ্য যাচাই করুন।</p></details>
+<span class="kicker">FAQ</span><h2 data-bn="সাধারণ প্রশ্নের উত্তর" data-en="Frequently asked questions">Frequently asked questions</h2>
+<details><summary data-bn="ল্যাপটপ ছাড়াই কি agent চালানো যায়?" data-en="Can I run an agent without a laptop?">Can I run an agent without a laptop?</summary><p data-bn="Remote Agents workflow-তে cloud-এ কাজ শুরু করা যায়; অ্যাকাউন্টে feature আছে কিনা যাচাই করুন।" data-en="Yes via Remote Agents in the cloud; verify availability.">Yes via Remote Agents in the cloud; verify availability.</p></details>
+<details><summary data-bn="Remote Agents আর Remote Control-এর পার্থক্য?" data-en="Remote Agents vs Remote Control?">Remote Agents vs Remote Control?</summary><p data-bn="Remote Agents cloud-এ নতুন task; Remote Control desktop/CLI session ফোন থেকে দেখা ও অনুমোদন।" data-en="Remote Agents start cloud tasks; Remote Control monitors desktop/CLI sessions.">Remote Agents start cloud tasks; Remote Control monitors desktop/CLI sessions.</p></details>
+<details><summary data-bn="GitHub কি বাধ্যতামূলক?" data-en="Is GitHub required?">Is GitHub required?</summary><p data-bn="Cloud workflow-তে repository সংযোগ গুরুত্বপূর্ণ হতে পারে।" data-en="A repo connection may be important for cloud workflows.">A repo connection may be important for cloud workflows.</p></details>
+<details><summary data-bn="দাম বা free limit কত?" data-en="Price or free limit?">Price or free limit?</summary><p data-bn="এখানে নির্দিষ্ট দাম দাবি করা হয়নি; অফিসিয়াল তথ্য যাচাই করুন।" data-en="No specific price is claimed here; verify official info.">No specific price is claimed here; verify official info.</p></details>
 </div></section>
 
 <section><div class="wrap"><div class="cta">
-<h2 data-bn="একটি ছোট repository দিয়ে প্রথম mobile agent task শুরু করুন" data-en="Start your first mobile agent task">একটি ছোট repository দিয়ে প্রথম mobile agent task শুরু করুন</h2>
-<p data-bn="ছোট লক্ষ্য, সীমিত permission, স্পষ্ট নির্দেশনা, কঠোর review।" data-en="Small goal, limited permissions, clear instructions, strict review.">ছোট লক্ষ্য, সীমিত permission, স্পষ্ট নির্দেশনা, কঠোর review।</p>
-<a class="btn" href="#start" data-bn="শুরুর ধাপগুলো আবার দেখুন ↑" data-en="Review the steps ↑">শুরুর ধাপগুলো আবার দেখুন ↑</a>
+<h2 data-bn="একটি ছোট repository দিয়ে প্রথম mobile agent task শুরু করুন" data-en="Start your first mobile agent task">Start your first mobile agent task</h2>
+<p data-bn="ছোট লক্ষ্য, সীমিত permission, স্পষ্ট নির্দেশনা, কঠোর review।" data-en="Small goal, limited permissions, clear instructions, strict review.">Small goal, limited permissions, clear instructions, strict review.</p>
+<a class="btn" href="#start" data-bn="শুরুর ধাপগুলো আবার দেখুন ↑" data-en="Review the steps ↑">Review the steps ↑</a>
 </div></div></section>
 </main>
 <footer><div class="wrap">
-<strong>Antigravity Mobile Guide</strong>
-<p data-bn="স্বাধীন শিক্ষামূলক গাইড। Google, Gemini, Antigravity ও GitHub সংশ্লিষ্ট প্রতিষ্ঠানের trademark। Feature, model, plan ও availability বদলাতে পারে। এই সাইটটি ChatGPT Free বানিয়েছে।" data-en="Independent educational guide. Trademarks belong to their owners. Features and availability may change. Built by ChatGPT Free.">স্বাধীন শিক্ষামূলক গাইড। Google, Gemini, Antigravity ও GitHub সংশ্লিষ্ট প্রতিষ্ঠানের trademark। Feature, model, plan ও availability বদলাতে পারে। এই সাইটটি ChatGPT Free বানিয়েছে।</p>
-<div class="sources"><a href="https://antigravity.google/" target="_blank" rel="noopener">Antigravity</a><a href="https://play.google.com/store/apps/details?id=com.google.android.apps.antigravity" target="_blank" rel="noopener">Google Play</a><a href="https://github.com/" target="_blank" rel="noopener">GitHub</a></div>
+<div class="footer-main">
+<div class="footer-col">
+<a class="footer-brand" href="#top"><span class="logo" aria-hidden="true">✦</span><span>Antigravity Mobile Guide</span></a>
+<p data-bn="স্বাধীন শিক্ষামূলক গাইড। Google, Gemini, Antigravity ও GitHub সংশ্লিষ্ট প্রতিষ্ঠানের trademark। Feature, model, plan ও availability বদলাতে পারে। এই সাইটটি ChatGPT Free বানিয়েছে।" data-en="Independent educational guide. Google, Gemini, Antigravity and GitHub are trademarks of their respective owners. Features, models, plans and availability may change. This site was built by ChatGPT Free.">Independent educational guide. Google, Gemini, Antigravity and GitHub are trademarks of their respective owners. Features, models, plans and availability may change. This site was built by ChatGPT Free.</p>
+<div class="sources"><a href="https://antigravity.google/" target="_blank" rel="noopener">Antigravity ↗</a><a href="https://play.google.com/store/apps/details?id=com.google.android.apps.antigravity" target="_blank" rel="noopener">Google Play ↗</a><a href="https://github.com/" target="_blank" rel="noopener">GitHub ↗</a></div>
+</div>
+<nav class="footer-col" aria-label="Footer"><h4 data-bn="দ্রুত লিংক" data-en="Quick Links">Quick Links</h4><ul><li><a href="#intro" data-bn="পরিচিতি" data-en="Introduction">Introduction</a></li><li><a href="#features" data-bn="ফিচার" data-en="Features">Features</a></li><li><a href="#start" data-bn="শুরু করুন" data-en="Get Started">Get Started</a></li><li><a href="#workflow" data-bn="Workflow" data-en="Workflow">Workflow</a></li><li><a href="#ideas" data-bn="ধারণা" data-en="Ideas">Ideas</a></li></ul></nav>
+<div class="footer-col"><h4 data-bn="আরও জানুন" data-en="Explore">Explore</h4><ul>
+<li><a href="#safety" data-bn="সীমাবদ্ধতা ও সতর্কতা" data-en="Limits &amp; Safety">Limits &amp; Safety</a></li>
+<li><a href="#faq" data-bn="সাধারণ প্রশ্ন" data-en="FAQ">FAQ</a></li>
+<li><a href="#start" data-bn="ধাপে ধাপে শুরু" data-en="Step-by-Step Start">Step-by-Step Start</a></li>
+<li><a href="#top" data-bn="উপরে ফিরুন" data-en="Back to Top">Back to Top</a></li></ul></div>
+<div class="footer-col"><h4 data-bn="লেখক" data-en="Author">Author</h4>
+<p style="margin:0 0 12px"><span class="author">Isahak Ali</span><br><span data-bn="AI দিয়ে আধুনিক ওয়েবসাইট বানাই" data-en="Building modern websites with AI">Building modern websites with AI</span></p>
+<ul>
+<li><a href="https://github.com/isahakdev" target="_blank" rel="noopener">GitHub — isahakdev ↗</a></li>
+<li><a href="https://www.linkedin.com/in/md-isahak-ali" target="_blank" rel="noopener">LinkedIn ↗</a></li>
+<li><a href="mailto:mdisahakali354@gmail.com">mdisahakali354@gmail.com</a></li>
+</ul></div>
+</div>
+<div class="footer-bottom">
+<span>© <span id="year">2026</span> <span class="author">Isahak Ali</span>. <span data-bn="সর্বস্বত্ব সংরক্ষিত।" data-en="All rights reserved.">All rights reserved.</span></span>
+<span data-bn="শিক্ষামূলক উদ্দেশ্যে তৈরি — অফিসিয়াল Google সাইট নয়।" data-en="Made for learning — not an official Google site.">Made for learning — not an official Google site.</span>
+</div>
 </div></footer>
+<button id="toTop" aria-label="Back to top" title="Back to top">↑</button>
 <script>
 (function(){
 var lang=localStorage.getItem('ag-lang-v2')||'en';
@@ -219,6 +303,20 @@ applyTheme(theme);
 document.getElementById('themeBtn').onclick=function(){applyTheme(theme==='dark'?'light':'dark')};
 document.getElementById('allowBtn').onclick=function(){document.getElementById('approvalResult').textContent=lang==='bn'?'✅ অনুমোদিত (ডেমো)':'✅ Approved (demo)'};
 document.getElementById('denyBtn').onclick=function(){document.getElementById('approvalResult').textContent=lang==='bn'?'⛔ প্রত্যাখ্যাত (ডেমো)':'⛔ Denied (demo)'};
+
+var menuBtn=document.getElementById('menuBtn'),mobileMenu=document.getElementById('mobileMenu');
+function setMenu(open){mobileMenu.classList.toggle('open',open);menuBtn.classList.toggle('open',open);menuBtn.setAttribute('aria-expanded',open);menuBtn.setAttribute('aria-label',open?'Close menu':'Open menu')}
+menuBtn.onclick=function(){setMenu(!mobileMenu.classList.contains('open'))};
+mobileMenu.querySelectorAll('a').forEach(function(a){a.onclick=function(){setMenu(false)}});
+document.addEventListener('keydown',function(e){if(e.key==='Escape')setMenu(false)});
+document.addEventListener('click',function(e){if(mobileMenu.classList.contains('open')&&!e.target.closest('header'))setMenu(false)});
+var header=document.getElementById('siteHeader'),progress=document.getElementById('progress'),toTop=document.getElementById('toTop');
+function onScroll(){var y=scrollY,h=document.documentElement.scrollHeight-innerHeight;header.classList.toggle('scrolled',y>8);progress.style.width=(h>0?y/h*100:0)+'%';toTop.classList.toggle('show',y>600)}
+addEventListener('scroll',onScroll,{passive:true});onScroll();
+toTop.onclick=function(){scrollTo({top:0,behavior:'smooth'})};
+document.getElementById('year').textContent=new Date().getFullYear();
+var spy=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){document.querySelectorAll('.desktop-nav a').forEach(function(a){a.classList.toggle('active',a.getAttribute('href')==='#'+e.target.id)})}})},{rootMargin:'-40% 0px -55% 0px'});
+['intro','features','start','workflow','ideas','safety','faq'].forEach(function(id){var el=document.getElementById(id);if(el)spy.observe(el)});
 })();
 </script>
 </body>
